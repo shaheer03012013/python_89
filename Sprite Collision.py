@@ -6,7 +6,7 @@ MOVEMENT_SPEED = 5
 FONT_SIZE = 72
 
 pygame.init()
-pygame.transform.scale(pygame.image.load("data:image/jpeg;base64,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"),
+pygame.transform.scale(pygame.image.load("https://tse1.mm.bing.net/th/id/OIP.xRGYhhP6KtHvYWlRVcvWhwHaHk?r=0&pid=Api&h=220&P=0"),
 (SCREEN_WIDTH, SCREEN_HEIGHT))
 font = pygame.font.SysFont("Times New Roman", FONT_SIZE)
 
@@ -22,4 +22,40 @@ class Sprite(pygame.sprite.Sprite):
             self.rect.x = max(min(self.rect.x + x_change, SCREEN_WIDTH - self.rect.width), 0)
             self.rect.y = max(min(self.rect.y + y_change, SCREEN_HEIGHT - self.rect.height), 0)
             
-screen = 
+screen = pygame.display.set_mode((SCREEN_WIDTH, SCREEN_HEIGHT))
+pygame.display.set_caption("Sprite Collision")
+
+sprite1 = Sprite(pygame.Color('black'), 20, 30)
+sprite1.rect.x, sprite1.rect.y = random.randint(0, SCREEN_WIDTH - sprite1.rect.width), random.randint(0, SCREEN_HEIGHT - sprite1.rect.height)
+all_sprites.add(sprite1)
+
+sprite2 = Sprite(pygame.Color('red'), 20, 30)
+sprite2.rect.x, sprite2.rect.y = random.randint(0, SCREEN_WIDTH - sprite2.rect.width), random.randint(0, SCREEN_HEIGHT - sprite2.rect.height)
+all_sprites.add(sprite2)
+
+running, won = True, False
+clock = pygame.time.CLock()
+
+while running:
+    for event in pygame.event.get():
+        if event.type == pygame.QUIT or (event.type == pygame.KEYDOWN and event.key == pygame.K_x):
+            running = False
+        if not won:
+            keys = pygame.key.get_pressed()
+            x_change = (keys[pygame.K_RIGHT] - keys[pygame.K_LEFT]) * MOVEMENT_SPEED
+            y_change = (keys[pygame.K_DOWN] - keys[pygame.K_UP]) * MOVEMENT_SPEED
+            sprite1.move(x_change, y_change)
+        if sprite1.rect.colliderect(sprite2.rect):
+            won = True
+
+    screen.blit(background_image, (0, 0))
+    all_sprites.draw(screen)
+
+    if won:
+        win_text = font.render("You win!", True, pygame.Color('black'))
+        screen.blit(win_text, (SCREEN_WIDTH // 2 - win_text.get_width() // 2, SCREEN_HEIGHT // 2 - win_text.get_height() // 2))
+
+        pygame.display.flip()
+        clock.tick(90)
+
+pygame.quit()
